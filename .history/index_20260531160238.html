@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  >
+
+  <title>
+    Gestionnaire des étudiants
+  </title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Jquery -->
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>
+      Gestionnaire des étudiants
+    </h1>
+
+    <!-- Formulaire -->
+
+    <form id="formulaire">
+
+      <input
+        type="text"
+        id="nom"
+        placeholder="Nom de l'étudiant"
+      >
+
+      <input
+        type="number"
+        id="note"
+        placeholder="Note /20"
+        min="0"
+        max="20"
+      >
+
+      <button type="submit">
+        Ajouter
+      </button>
+
+    </form>
+
+    <!-- Message erreur -->
+
+    <p id="messageErreur"></p>
+
+    <!-- Clear -->
+
+    <button id="clearAll">
+      Tout effacer
+    </button>
+
+    <!-- Liste -->
+
+    <ul id="listeEtudiants"></ul>
+
+  </div>
+
+  <!-- Modal -->
+
+  <div id="modalOverlay" class="modal-overlay">
+
+    <div class="modal">
+
+      <h2 id="modalTitre">
+        Confirmation
+      </h2>
+
+      <input
+        type="number"
+        id="modalInput"
+        placeholder="Nouvelle note"
+      >
+
+      <div class="modal-actions">
+
+        <button id="modalConfirm">
+          Confirmer
+        </button>
+
+        <button id="modalCancel">
+          Annuler
+        </button>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- Js -->
+
+  <script src="app.js"></script>
+
+</body>
+
+</html>

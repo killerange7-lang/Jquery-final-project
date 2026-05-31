@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f4;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 600px;
+  margin: 40px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input {
+  flex: 1;
+  padding: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+#clearAll {
+  background: red;
+  color: white;
+  margin-bottom: 20px;
+}
+
+#messageErreur {
+  color: red;
+  margin-bottom: 10px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* COULEURS CONDITIONNELLES */
+
+.rouge {
+  background: #ffb3b3;
+}
+
+.orange {
+  background: #ffd699;
+}
+
+.vert {
+  background: #b3ffb3;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.supprimer {
+  background: crimson;
+  color: white;
+}
+
+.modifier {
+  background: orange;
+  color: white;
+}

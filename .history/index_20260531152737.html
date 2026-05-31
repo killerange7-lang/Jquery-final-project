@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestionnaire d'Étudiants</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📚 Gestionnaire d'Étudiants</h1>
+            <p>Suivi des notes et performances</p>
+        </header>
+
+        <div class="form-container">
+            <form id="form-etudiant">
+                <div class="input-group">
+                    <input type="text" id="nom" placeholder="Nom complet de l'étudiant" required>
+                    <input type="number" id="note" min="0" max="20" step="0.25" 
+                           placeholder="Note /20" required>
+                </div>
+                <button type="submit" id="btn-ajouter">Ajouter</button>
+            </form>
+
+            <p id="erreur" class="erreur"></p>
+        </div>
+
+        <div class="actions">
+            <button id="btn-tout-effacer" class="btn-danger">
+                🗑 Tout effacer
+            </button>
+        </div>
+
+        <ul id="liste-etudiants"></ul>
+
+        <div id="stats" class="stats"></div>
+    </div>
+
+    
+</body>
+</html>

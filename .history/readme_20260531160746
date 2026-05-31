@@ -1,0 +1,122 @@
+# Gestionnaire des Étudiants
+
+## Description
+
+Ce projet est une mini application web développée avec :
+
+- HTML5
+- CSS3
+- JavaScript
+- jQuery
+
+L’application permet de gérer une liste d’étudiants avec leurs notes grâce à un système dynamique utilisant le DOM et le LocalStorage.
+
+Les données restent sauvegardées même après le rechargement de la page.
+
+---
+
+# Fonctionnalités
+
+## Ajouter un étudiant
+
+L’utilisateur peut ajouter :
+- un prénom
+- une note sur 20
+
+---
+
+## Validation des champs
+
+Le formulaire vérifie :
+- que les champs ne sont pas vides
+- que le prénom contient au moins 3 caractères
+- que le prénom contient uniquement des lettres
+- que la note est comprise entre 0 et 20
+
+---
+
+## Affichage dynamique
+
+Les étudiants apparaissent immédiatement dans la liste sans rechargement de page.
+
+---
+
+## Couleurs conditionnelles
+
+| Note | Mention | Couleur |
+|---|---|---|
+| 0 → 9 | Insuffisant | Rouge |
+| 10 → 13 | Assez Bien | Orange |
+| 14 → 17 | Bien | Vert |
+| 18 → 20 | Excellent | Vert clair |
+
+---
+
+## Animation des mentions
+
+Une animation en diagonale apparaît automatiquement sur chaque étudiant :
+
+- Insuffisant
+- Assez Bien
+- Bien
+- Excellent
+
+---
+
+## Modifier une note
+
+La modification se fait directement dans le site grâce à une fenêtre modale personnalisée.
+
+---
+
+## Supprimer un étudiant
+
+Chaque étudiant possède un bouton “Supprimer”.
+
+---
+
+## Bouton “Tout effacer”
+
+Permet de :
+- supprimer tous les étudiants
+- vider complètement le LocalStorage
+
+avec confirmation intégrée dans le site.
+
+---
+
+## LocalStorage
+
+Les données sont sauvegardées automatiquement dans le navigateur.
+
+Les étudiants restent affichés après actualisation de la page.
+
+---
+
+## Date d’ajout
+
+Chaque étudiant possède :
+- sa date d’ajout
+- sauvegardée dans LocalStorage
+
+---
+
+# Technologies utilisées
+
+- HTML5
+- CSS3
+- JavaScript
+- jQuery
+- LocalStorage
+
+---
+
+# Structure du projet
+
+```bash
+gestion-etudiants/
+│
+├── index.html
+├── style.css
+├── app.js
+└── README.md
